@@ -50,7 +50,7 @@ export const siteConfig = {
   social: {
     linkedin: "https://www.linkedin.com/in/sanskar-yede-b61798294",
     github: "https://github.com/Sanskargithub03",
-    resume: "https://drive.google.com/file/d/1tvziS5aTx6X_6VkX2USbJQomcG5MaC2W/view?usp=sharing",
+    resume: "https://drive.google.com/file/d/17TslUyEjth6oTfgDZyGfqkIBIUOnN5aE/view?usp=sharing",
   },
 
   nav: [
