@@ -8,36 +8,37 @@ export default function ExperienceSection() {
 
   const gramiqExperience = {
     slug: "gramiq",
-    role: "Fundraising, Growth & Strategy Intern",
+    role: "Growth & Fundraising Strategy Intern",
     org: "GramIQ",
     logo: "/images/gramiqlogo.png",
-    period: "2026 — Present",
+    period: "Sep 2026 — Present",
 
     website: "https://gramiq.ai/",
     linkedin: "https://www.linkedin.com/company/gramiq/",
 
-    tags: ["Product", "Growth", "Strategy", "User Acquisition"],
+    tags: ["Growth", "Fundraising", "Strategy", "User Acquisition"],
 
     highlights: [
       {
-        value: "Product",
-        label: "User & market insights",
+        value: "3,600+",
+        label: "Users onboarded",
       },
       {
-        value: "Growth",
-        label: "Acquisition & outreach",
+        value: "40 days",
+        label: "Acquisition programme",
       },
       {
-        value: "Strategy",
-        label: "Business & ecosystem research",
+        value: "Investor",
+        label: "Meetings & pitching",
       },
     ],
 
     impact: [
+      "Led a user acquisition programme that onboarded 3,600+ users in 40 days by identifying target segments, channels, and relevant communities for GramIQ.",
+      "Took part in investor meetings and pitching, supporting GramIQ's fundraising and business growth.",
       "Research users, markets, competitors, and the agri-tech ecosystem to identify customer needs, business opportunities, and product insights.",
-      "Support user acquisition and outreach initiatives by identifying target segments, channels, and relevant communities for GramIQ's products and initiatives.",
       "Translate market and user research into structured insights that inform product, growth, and strategic decision-making.",
-      "Identify and evaluate grants, CSR programs, accelerators, awards, and partnership opportunities to support fundraising and business growth.",
+      "Identify and evaluate grants, CSR programs, accelerators, awards, and partnership opportunities to support fundraising.",
       "Develop social media and outreach strategies to improve product visibility, communicate value propositions, and strengthen ecosystem engagement.",
     ],
   };
